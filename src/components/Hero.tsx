@@ -168,7 +168,7 @@ export const Hero: React.FC<HeroProps> = ({ activeIntent, onSelectIntent }) => {
         {/* Adjacency proof row below hero */}
         <div className="mt-12 grid grid-cols-2 gap-4 border-t border-[#E8E1D8] pt-8 sm:grid-cols-4 dark:border-[#2A231F]">
           <div>
-            <p className="text-2xl font-bold tracking-tight text-[#1D1815] dark:text-[#FAF8F5] tabular-nums">3</p>
+            <p className="text-2xl font-bold tracking-tight text-[#1D1815] dark:text-[#FAF8F5] tabular-nums">4</p>
             <p className="mt-1 text-xs text-[#695043] dark:text-[#A89582]">Sites réels actifs en ligne</p>
           </div>
           <div>

@@ -7,11 +7,14 @@ import React, { useState, useEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Projects } from './components/Projects';
+import { Testimonials } from './components/Testimonials';
 import { Services } from './components/Services';
 import { PacksPricing } from './components/PacksPricing';
 import { CareerTimeline } from './components/CareerTimeline';
+import { SportSection } from './components/SportSection';
 import { SkillsLanguages } from './components/SkillsLanguages';
 import { RecruiterSection } from './components/RecruiterSection';
+import { InternshipSection } from './components/InternshipSection';
 import { Workflow } from './components/Workflow';
 import { FAQ } from './components/FAQ';
 import { Contact } from './components/Contact';
@@ -84,6 +87,9 @@ export default function App() {
         {/* 1. Projects Section */}
         <Projects />
 
+        {/* Testimonials / Client Reviews Section */}
+        <Testimonials onShowToast={handleShowToast} />
+
         {/* 2. Services Section */}
         <Services />
 
@@ -93,11 +99,17 @@ export default function App() {
         {/* 4. Career & Student Life Timeline */}
         <CareerTimeline />
 
+        {/* Sport Section */}
+        <SportSection />
+
         {/* 5. Skills & Languages */}
         <SkillsLanguages />
 
         {/* 6. Section dedicated to Recruiters & Schools / Juries */}
         <RecruiterSection onOpenCvModal={() => setCvModalOpen(true)} />
+
+        {/* Final-year Internship Section */}
+        <InternshipSection />
 
         {/* 7. 4-Step Workflow */}
         <Workflow />

@@ -24,7 +24,7 @@ export const Projects: React.FC = () => {
         </div>
 
         {/* Projects Grid */}
-        <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-2">
           {PROJECTS.map((project) => (
             <div
               key={project.id}
@@ -119,7 +119,7 @@ export const Projects: React.FC = () => {
                   rel="noopener noreferrer"
                   className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-[#9C7F70] bg-transparent py-2.5 text-xs font-semibold text-[#836758] transition-colors hover:bg-[#9C7F70] hover:text-white dark:border-[#9C7F70] dark:text-[#B79D8E] dark:hover:bg-[#9C7F70] dark:hover:text-white"
                 >
-                  <span>Visiter le site en ligne</span>
+                  <span>{project.buttonLabel ?? 'Visiter le site en ligne'}</span>
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>

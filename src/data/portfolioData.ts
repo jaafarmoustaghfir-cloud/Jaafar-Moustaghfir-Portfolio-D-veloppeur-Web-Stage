@@ -1,4 +1,4 @@
-import { Project, ServiceItem, PackItem, TimelineEntry, FAQItem } from '../types';
+import { Project, ServiceItem, PackItem, TimelineEntry, FAQItem, TestimonialItem } from '../types';
 
 export const PERSONAL_INFO = {
   name: 'Jaafar Moustaghfir',
@@ -14,7 +14,7 @@ export const PERSONAL_INFO = {
   socials: {
     github: 'https://github.com/jaafarmoustaghfir',
     linkedin: 'https://www.linkedin.com/in/jaafar-moustaghfir-439336411',
-    instagram: 'https://www.instagram.com/jaafarmoustaghfir',
+    instagram: 'https://www.instagram.com/jaafar__moustaghfir',
   },
 };
 
@@ -60,6 +60,20 @@ export const PROJECTS: Project[] = [
       'Permet aux élèves de calculer précisément leurs chances d\'admission en 1 seconde et de s\'entraîner efficacement avec des annales corrigées en accès libre.',
     technologies: ['HTML5', 'CSS3', 'JavaScript / Algorithmique', 'Architecture Web', 'Netlify'],
     metricsOrHighlight: 'Simulateur de seuils 75/25 + QCM interactifs',
+  },
+  {
+    id: 'mcs-elegance',
+    title: 'MCS Élégance',
+    sector: 'E-commerce & Mode',
+    url: 'https://mcselegance.netlify.app/',
+    imageUrl: '/mcs_elegance.jpg',
+    realization:
+      'Boutique en ligne de pyjamas et vêtements de nuit pour femmes au Maroc, en arabe et en français, avec catalogue, panier et livraison. Elle dispose d\'un espace admin pour gérer les produits, les commandes et les statistiques.',
+    userBenefit:
+      'Parcours d\'achat fluide et bilingue (arabe et français) avec panier et livraison au Maroc, complété par une gestion autonome des produits, commandes et statistiques.',
+    technologies: ['E-commerce', 'Arabe / Français', 'Catalogue & Panier', 'Espace Admin', 'Netlify'],
+    metricsOrHighlight: 'Boutique bilingue AR/FR · Espace admin',
+    buttonLabel: 'Voir le site',
   },
 ];
 
@@ -149,7 +163,7 @@ export const PACKS: PackItem[] = [
     id: 'essentiel',
     name: 'Pack Essentiel',
     tagline: 'L\'indispensable pour une présence en ligne propre et professionnelle.',
-    priceNote: '[À REMPLIR]',
+    priceNote: 'Tarif à discuter',
     idealFor: 'Artisans, indépendants, commerces locaux débutant en ligne',
     features: [
       'Site vitrine 1 à 3 pages optimisées',
@@ -166,7 +180,7 @@ export const PACKS: PackItem[] = [
     id: 'pro',
     name: 'Pack Pro',
     tagline: 'La solution complète pour développer votre clientèle et vos réservations.',
-    priceNote: '[À REMPLIR]',
+    priceNote: 'Tarif à discuter',
     isFeatured: true,
     idealFor: 'PME, agences de location, cabinets, structures en croissance',
     features: [
@@ -184,7 +198,7 @@ export const PACKS: PackItem[] = [
     id: 'sur-mesure',
     name: 'Pack Sur Mesure',
     tagline: 'Pour les projets spécifiques : portails institutionnels ou outils interactifs.',
-    priceNote: '[À REMPLIR]',
+    priceNote: 'Tarif à discuter',
     idealFor: 'Communes, associations, plateformes éducatives, calculateurs métier',
     features: [
       'Cahier des charges personnalisé et modélisation',
@@ -309,5 +323,44 @@ export const FAQS: FAQItem[] = [
     question: 'Quelles sont les modalités de paiement ?',
     answer:
       'Les conditions sont définies en amont sur le devis : généralement un acompte au lancement des travaux puis le solde à la mise en ligne et livraison du projet. Moyens acceptés : virement bancaire ou modalités convenues ensemble.',
+  },
+];
+
+export const TESTIMONIALS: TestimonialItem[] = [
+  {
+    id: 'avis-ouled-teima',
+    projectTitle: 'Commune d\'Ouled Teima',
+    projectSector: 'Service Public & Institutionnel',
+    quote: '[À REMPLIR : retour vérifié sur le portail d\'état civil en ligne]',
+    authorName: '[À REMPLIR]',
+    authorRole: 'Responsable ou utilisateur · Commune d\'Ouled Teima',
+    isPlaceholder: true,
+  },
+  {
+    id: 'avis-skysouss-cars',
+    projectTitle: 'Sky Souss Cars',
+    projectSector: 'Location de Véhicules & Tourisme',
+    quote: '[À REMPLIR : retour vérifié sur le site vitrine et la réservation WhatsApp]',
+    authorName: '[À REMPLIR]',
+    authorRole: 'Direction · Sky Souss Cars Agadir',
+    isPlaceholder: true,
+  },
+  {
+    id: 'avis-jaafar-tawjih',
+    projectTitle: 'Jaafar Tawjih',
+    projectSector: 'EdTech & Orientation Scolaire',
+    quote: '[À REMPLIR : retour d\'un bachelier ou étudiant utilisateur du simulateur 75/25]',
+    authorName: '[À REMPLIR]',
+    authorRole: 'Étudiant / Utilisateur',
+    isPlaceholder: true,
+  },
+  {
+    id: 'avis-mcs-elegance',
+    projectTitle: 'MCS Élégance',
+    projectSector: 'E-commerce & Mode',
+    quote: '[À REMPLIR : retour vérifié sur la boutique bilingue et l\'espace admin]',
+    authorName: '[À REMPLIR]',
+    authorRole: 'Direction · MCS Élégance',
+    isPlaceholder: true,
   },
 ];

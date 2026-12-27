@@ -11,6 +11,7 @@ export interface Project {
   userBenefit: string;
   technologies: string[];
   metricsOrHighlight?: string;
+  buttonLabel?: string;
 }
 
 export interface ServiceItem {
@@ -45,4 +46,14 @@ export interface TimelineEntry {
 export interface FAQItem {
   question: string;
   answer: string;
+}
+
+export interface TestimonialItem {
+  id: string;
+  projectTitle: string;
+  projectSector: string;
+  quote: string;
+  authorName: string;
+  authorRole: string;
+  isPlaceholder?: boolean;
 }

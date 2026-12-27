@@ -57,10 +57,10 @@ export const PacksPricing: React.FC<PacksPricingProps> = ({ onSelectPackForQuote
                     {pack.tagline}
                   </p>
 
-                  {/* Price Block: [À REMPLIR] transparent representation */}
+                  {/* Price Block */}
                   <div className="mt-5 rounded-lg border border-[#E8E1D8] bg-[#FAF8F5] p-3 text-center dark:border-[#2A231F] dark:bg-[#251E1A]">
                     <span className="text-sm font-semibold tracking-wide text-[#9C7F70] dark:text-[#B79D8E]">
-                      Tarif : {pack.priceNote}
+                      {pack.priceNote}
                     </span>
                     <p className="text-[11px] text-[#836758] dark:text-[#A89582] mt-0.5">
                       Sur devis gratuit selon vos fonctionnalités
